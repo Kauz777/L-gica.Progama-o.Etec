@@ -1,0 +1,46 @@
+programa {
+
+    funcao inicio() {
+
+        // Declaração de variáveis
+        real A,B,C
+        real soma
+        real media
+
+        // a, b , c
+        escreva("Digite o valor de A: ")
+        leia(A)
+
+        escreva("Digite o valor de B: ")
+        leia(B)
+
+        escreva("Digite o valor de C: ")
+        leia(C)
+
+       
+        // CALCULO
+
+       
+        soma = A + B + C
+        media = soma / 3
+
+        escreva ("Soma = ", soma)
+        escreva ("Média = ", media)
+
+        // SE
+        se (soma == 0) {
+            escreva("Soma igual a zero")
+        } 
+        senao se (soma < 10) {
+            escreva("Soma abaixo de 10")
+        } 
+        senao se (soma >= 10 e soma <= 100) {
+            escreva("Soma está entre 10 a 100")
+        } 
+        senao {
+            escreva("Soma acima de 100")
+        }
+
+    }
+
+}

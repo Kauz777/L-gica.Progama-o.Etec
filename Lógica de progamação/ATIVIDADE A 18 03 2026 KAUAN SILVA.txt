@@ -1,0 +1,37 @@
+programa {
+
+    funcao inicio() {
+
+        real A,B,C
+        real soma
+        real media
+        
+        escreva("Digite o valor de A: ")
+        leia(A)
+
+        escreva("Digite o valor de B: ")
+        leia(B)
+
+        escreva("Digite o valor de C: ")
+        leia(C)
+
+        // MÉDIA
+        soma = A + B + C
+        media = soma / 3
+
+        escreva("Soma = ", soma, " | Média = ", media)
+
+        // SE
+        se (media == 5) {
+            escreva("\n Média igual a 5")
+        } 
+        senao se (media < 5) {
+            escreva("\n Média abaixo de 5")
+        } 
+        senao {
+            escreva("\n Média acima de 5")
+        }
+
+    }
+
+}
